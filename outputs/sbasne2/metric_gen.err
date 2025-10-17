@@ -1,0 +1,16 @@
+2025-05-29 11:47:39.944053: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1748533660.148744 1453488 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1748533660.221449 1453488 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1748533660.716165 1453488 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1748533660.716188 1453488 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1748533660.716192 1453488 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1748533660.716195 1453488 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-05-29 11:47:40.759576: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Traceback (most recent call last):
+  File "/projects/mzampier/delta/sarcasm_bench/compute_all_exp_score.py", line 71, in <module>
+    from utils import generate_all_models_violin_grid
+  File "/projects/mzampier/delta/sarcasm_bench/utils.py", line 15, in <module>
+    from sklearn.metrics import accuracy_score, fbeta_score, precision_score, recall_score
+ModuleNotFoundError: No module named 'sklearn'

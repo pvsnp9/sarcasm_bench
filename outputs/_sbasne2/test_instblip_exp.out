@@ -1,0 +1,7 @@
+
+==================== Starting InstructBLIP Explanation  ====================
+Loading InstructBLIP model: Salesforce/instructblip-flan-t5-xl...
+InstructBLIP Model loaded. Device map: {'': 0}
+Successfully saved explanations to /projects/mzampier/delta/sarcasm_bench/outputs/explanation/instructblip2_explanation.json
+
+==================== Completed Generating Explanation ====================

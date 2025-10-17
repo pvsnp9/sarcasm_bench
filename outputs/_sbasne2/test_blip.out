@@ -1,0 +1,70 @@
+Starting BLIP-2 Sarcasm Detection Pipeline...
+Loading BLIP-2 model: Salesforce/blip2-opt-2.7b...
+BLIP-2 Model loaded. Device map: {'': 0}
+BLIP-2 Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+Starting BLIP-2 inference: type='zero', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+BLIP-2 inference completed: type='zero', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='zero', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+BLIP-2 inference completed: type='zero', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5680 (1704/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='zero', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+BLIP-2 inference completed: type='zero', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4723 (1417/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+
+===== Processing Inference Type: one =====
+Building BLIP-2 text example assets for 1-shot...
+Built BLIP-2 text example assets for 1-shot successfully.
+Starting BLIP-2 inference: type='one', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+BLIP-2 inference completed: type='one', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='one', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+BLIP-2 inference completed: type='one', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5657 (1697/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='one', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+BLIP-2 inference completed: type='one', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4487 (1346/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+
+===== Processing Inference Type: few =====
+Building BLIP-2 text example assets for 3-shot...
+Built BLIP-2 text example assets for 3-shot successfully.
+Starting BLIP-2 inference: type='few', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+BLIP-2 inference completed: type='few', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='few', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+BLIP-2 inference completed: type='few', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5587 (1676/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+Starting BLIP-2 inference: type='few', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+BLIP-2 inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4767 (1430/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/blip2-opt-2.7b_metrics.log
+
+==================== BLIP-2 Pipeline Finished ====================

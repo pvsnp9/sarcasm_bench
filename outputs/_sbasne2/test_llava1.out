@@ -1,0 +1,79 @@
+Starting LLaVA Sarcasm Detection Pipeline...
+Loading model: llava-hf/llava-1.5-7b-hf...
+Model loaded on device: cuda
+Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+Starting inference for type 'zero' on dataset 'MMSD2Dataset'
+DataLoader created with 24635 batches.
+Inference completed for 'zero' on 'MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4632 (1390/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'zero' on dataset 'MuseDataset'
+DataLoader created with 3510 batches.
+Inference completed for 'zero' on 'MuseDataset'. Total samples: 3001
+Overall Accuracy: 0.9977 (2994/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'zero' on dataset 'SarcNetDataset'
+DataLoader created with 3335 batches.
+Inference completed for 'zero' on 'SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5578 (1674/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+
+===== Processing Inference Type: one =====
+Building assets for 1-shot...
+Built assets for 1-shot successfully (2 images).
+Starting inference for type 'one' on dataset 'MMSD2Dataset'
+DataLoader created with 24635 batches.
+Inference completed for 'one' on 'MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4715 (1415/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'one' on dataset 'MuseDataset'
+DataLoader created with 3510 batches.
+Inference completed for 'one' on 'MuseDataset'. Total samples: 3001
+Overall Accuracy: 1.0000 (3001/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'one' on dataset 'SarcNetDataset'
+DataLoader created with 3335 batches.
+Inference completed for 'one' on 'SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5581 (1675/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+
+===== Processing Inference Type: few =====
+Building assets for 3-shot...
+Built assets for 3-shot successfully (6 images).
+Starting inference for type 'few' on dataset 'MMSD2Dataset'
+DataLoader created with 24635 batches.
+Inference completed for 'few' on 'MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.5258 (1578/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'few' on dataset 'MuseDataset'
+DataLoader created with 3510 batches.
+Inference completed for 'few' on 'MuseDataset'. Total samples: 3001
+Overall Accuracy: 0.0000 (0/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+Starting inference for type 'few' on dataset 'SarcNetDataset'
+DataLoader created with 3335 batches.
+Inference completed for 'few' on 'SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.4352 (1306/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/llava-1.5-7b-hf.log
+Metrics written to JSON file associated with llava-1.5-7b-hf.json
+
+==================== Pipeline Finished ====================

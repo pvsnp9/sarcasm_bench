@@ -1,0 +1,53 @@
+HF_HOME is now set to: /projects/mzampier/HF_CACHE
+Starting InstructBLIP Sarcasm Detection Pipeline...
+Loading InstructBLIP model: Salesforce/instructblip-flan-t5-xl...
+InstructBLIP Model loaded. Device map: {'': 0}
+InstructBLIP Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+2025-05-19 11:48:46 - INFO - Starting InstructBLIP inference: type='zero', dataset='SarcNetDataset'
+2025-05-19 11:48:46 - INFO - DataLoader created with 3335 batches.
+InstructBLIP inference completed: type='zero', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.6757 (2027/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+2025-05-19 11:56:43 - INFO - Starting InstructBLIP inference: type='zero', dataset='MMSD2Dataset'
+2025-05-19 11:56:43 - INFO - DataLoader created with 24635 batches.
+InstructBLIP inference completed: type='zero', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.6430 (1929/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+
+===== Processing Inference Type: one =====
+Building InstructBLIP text example assets for 1-shot...
+Built InstructBLIP text example assets for 1-shot successfully.
+2025-05-19 12:05:10 - INFO - Starting InstructBLIP inference: type='one', dataset='SarcNetDataset'
+2025-05-19 12:05:10 - INFO - DataLoader created with 3335 batches.
+InstructBLIP inference completed: type='one', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.6423 (1927/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+2025-05-19 12:13:09 - INFO - Starting InstructBLIP inference: type='one', dataset='MMSD2Dataset'
+2025-05-19 12:13:09 - INFO - DataLoader created with 24635 batches.
+InstructBLIP inference completed: type='one', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.6267 (1880/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+
+===== Processing Inference Type: few =====
+Building InstructBLIP text example assets for 3-shot...
+Built InstructBLIP text example assets for 3-shot successfully.
+2025-05-19 12:21:50 - INFO - Starting InstructBLIP inference: type='few', dataset='SarcNetDataset'
+2025-05-19 12:21:50 - INFO - DataLoader created with 3335 batches.
+InstructBLIP inference completed: type='few', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.6613 (1984/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+2025-05-19 12:29:27 - INFO - Starting InstructBLIP inference: type='few', dataset='MMSD2Dataset'
+2025-05-19 12:29:27 - INFO - DataLoader created with 24635 batches.
+InstructBLIP inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.6303 (1891/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/instructblip-flan-t5-xl_metrics.log
+
+==================== InstructBLIP Pipeline Finished ====================

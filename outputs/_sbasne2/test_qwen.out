@@ -1,0 +1,70 @@
+Starting Qwen-VL Sarcasm Detection Pipeline...
+Loading Qwen-VL model: Qwen/Qwen-VL...
+Qwen-VL Model loaded. Device map: {'': 0}
+Qwen-VL Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+Starting Qwen-VL inference: type='zero', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+Qwen-VL inference completed: type='zero', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='zero', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+Qwen-VL inference completed: type='zero', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5623 (1687/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='zero', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+Qwen-VL inference completed: type='zero', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4773 (1432/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+
+===== Processing Inference Type: one =====
+Building Qwen-VL text example assets for 1-shot...
+Built Qwen-VL text example assets for 1-shot successfully.
+Starting Qwen-VL inference: type='one', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+Qwen-VL inference completed: type='one', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='one', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+Qwen-VL inference completed: type='one', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5610 (1683/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='one', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+Qwen-VL inference completed: type='one', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4693 (1408/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+
+===== Processing Inference Type: few =====
+Building Qwen-VL text example assets for 3-shot...
+Built Qwen-VL text example assets for 3-shot successfully.
+Starting Qwen-VL inference: type='few', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+Qwen-VL inference completed: type='few', dataset='MuseDataset'. Total samples: 3000
+Overall Accuracy: 1.0000 (3000/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='few', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+Qwen-VL inference completed: type='few', dataset='SarcNetDataset'. Total samples: 3000
+Overall Accuracy: 0.5633 (1690/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+Starting Qwen-VL inference: type='few', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+Qwen-VL inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3000
+Overall Accuracy: 0.4880 (1464/3000)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/Qwen_Qwen-VL_metrics.log
+
+==================== Qwen-VL Pipeline Finished ====================

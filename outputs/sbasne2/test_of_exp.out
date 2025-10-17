@@ -1,0 +1,61 @@
+HF_HOME is now set to: /projects/mzampier/HF_CACHE
+Starting OpenFlamingo Sarcasm Detection Pipeline...
+Loading OpenFlamingo model components...
+ Lang Encoder: anas-awadalla/mpt-1b-redpajama-200b
+ Vision Encoder: ViT-L-14 (openai)
+You are using config.init_device='cpu', but you can also use config.init_device="meta" with Composer + FSDP for fast initialization.
+Flamingo model initialized with 1046992944 trainable parameters
+Downloading checkpoint: openflamingo/OpenFlamingo-3B-vitl-mpt1b/checkpoint.pt
+Loading checkpoint state dict...
+Checkpoint loaded.
+OpenFlamingo model ready.
+Moved OpenFlamingo model to device: cuda
+OpenFlamingo Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+Starting OpenFlamingo inference: type='zero', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+OpenFlamingo inference completed: type='zero', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.5358 (1608/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+Starting OpenFlamingo inference: type='zero', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+OpenFlamingo inference completed: type='zero', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.4382 (1315/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+
+===== Processing Inference Type: one =====
+Building OpenFlamingo assets for 1-shot...
+Built OpenFlamingo assets for 1-shot successfully (2 images).
+Starting OpenFlamingo inference: type='one', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+OpenFlamingo inference completed: type='one', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4802 (1441/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+Starting OpenFlamingo inference: type='one', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+OpenFlamingo inference completed: type='one', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.6365 (1910/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+
+===== Processing Inference Type: few =====
+Building OpenFlamingo assets for 3-shot...
+Built OpenFlamingo assets for 3-shot successfully (6 images).
+Starting OpenFlamingo inference: type='few', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+OpenFlamingo inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4652 (1396/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+Starting OpenFlamingo inference: type='few', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+OpenFlamingo inference completed: type='few', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5561 (1669/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+
+==================== OpenFlamingo Pipeline Finished ====================

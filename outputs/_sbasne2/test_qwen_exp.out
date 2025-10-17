@@ -1,0 +1,6 @@
+Generating Explanation with Qwen
+Loading Qwen-VL model: Qwen/Qwen-VL...
+Qwen-VL Model loaded. Device map: {'': 0}
+Qwen Model and Datasets loaded successfully.
+Successfully saved explanations to /projects/mzampier/delta/sarcasm_bench/outputs/explanation/qwen_explanation.json
+Completed Generating explanation for 3510 Image-text pair.

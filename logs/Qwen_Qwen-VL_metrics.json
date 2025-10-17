@@ -1,0 +1,74 @@
+[
+    {
+        "datetime": "2025-05-19 15:27:16",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "zero",
+        "accuracy": 0.51,
+        "f2_score": 0.0186,
+        "precision": 0.4783,
+        "recall": 0.015,
+        "predicted_samples": 3000,
+        "correct_predictions": 1530,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 17:00:54",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "zero",
+        "accuracy": 0.4327,
+        "f2_score": 0.0451,
+        "precision": 0.4397,
+        "recall": 0.0368,
+        "predicted_samples": 3000,
+        "correct_predictions": 1298,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 18:47:33",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "one",
+        "accuracy": 0.515,
+        "f2_score": 0.8349,
+        "precision": 0.5036,
+        "recall": 0.9993,
+        "predicted_samples": 3000,
+        "correct_predictions": 1545,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 20:31:57",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "one",
+        "accuracy": 0.584,
+        "f2_score": 0.8663,
+        "precision": 0.5768,
+        "recall": 0.9906,
+        "predicted_samples": 3000,
+        "correct_predictions": 1752,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 22:39:07",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "few",
+        "accuracy": 0.5053,
+        "f2_score": 0.8216,
+        "precision": 0.4834,
+        "recall": 0.9957,
+        "predicted_samples": 3000,
+        "correct_predictions": 1516,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-20 00:44:30",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "few",
+        "accuracy": 0.5977,
+        "f2_score": 0.857,
+        "precision": 0.5836,
+        "recall": 0.9707,
+        "predicted_samples": 3000,
+        "correct_predictions": 1793,
+        "total_samples": 3000
+    }
+]

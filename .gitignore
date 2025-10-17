@@ -1,0 +1,56 @@
+data/
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environments ---
+.env
+.venv/
+venv/
+ENV/
+env/
+.ipynb_checkpoints/
+
+# --- Packages ---
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+wheels/
+*.manifest
+*.spec
+
+# --- Logs & Databases ---
+*.log
+*.sqlite3
+*.log
+log.txt
+
+# --- Testing ---
+.coverage
+.tox/
+.nox/
+.cache/
+.pytest_cache/
+
+# --- Editors & IDEs ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- Dependency files ---
+requirements.txt
+environment.yml
+
+# --- Misc ---
+*.bak
+*.tmp

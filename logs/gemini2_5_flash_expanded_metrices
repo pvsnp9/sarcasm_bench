@@ -1,0 +1,26 @@
+[
+    {
+        "datetime": "2025-07-01 17:28:17",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "zero",
+        "accuracy": 0.75,
+        "f2_score": 0.8203,
+        "precision": 0.7,
+        "recall": 0.8571,
+        "predicted_samples": 100,
+        "correct_predictions": 75,
+        "total_samples": 100
+    },
+    {
+        "datetime": "2025-07-01 17:40:32",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "zero",
+        "accuracy": 0.6634,
+        "f2_score": 0.687,
+        "precision": 0.6667,
+        "recall": 0.6923,
+        "predicted_samples": 101,
+        "correct_predictions": 67,
+        "total_samples": 100
+    }
+]

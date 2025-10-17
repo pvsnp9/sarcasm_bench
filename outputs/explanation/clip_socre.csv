@@ -1,0 +1,8 @@
+model,Δ-CLIPScore_mean,Δ-CLIPScore_variance
+Qwen/Qwen-VL,-7.14315,25.514996
+Salesforce/blip2-opt-2.7b,0.83147,25.53213
+Salesforce/instructblip-flan-t5-xl,0.582625,27.749231
+google/gemma-3-27b-it,-2.063276,46.480809
+google/paligemma-3b-mix-224,0.756881,16.234051
+llava-hf/llava-1.5-7b-hf,1.966111,27.315356
+openflamingo/OpenFlamingo-3B-vitl-mpt1b,-1.750314,11.526082

@@ -1,0 +1,8 @@
+
+==================== Starting BLIP-2 Explanation ====================
+Loading BLIP-2 model: Salesforce/blip2-opt-2.7b...
+BLIP-2 Model loaded. Device map: {'': 0}
+BLIP-2 Model and MuseDataset loaded successfully.
+Successfully saved explanations to /projects/mzampier/delta/sarcasm_bench/outputs/explanation/blip2_explanation.json
+
+==================== Completed Generating BLIP-2 Explanation with 3510 Image-pairs  ====================

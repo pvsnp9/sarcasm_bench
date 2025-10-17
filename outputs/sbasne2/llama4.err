@@ -1,0 +1,20 @@
+Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]Fetching 50 files: 100%|██████████| 50/50 [00:00<00:00, 10661.14it/s]
+Loading checkpoint shards:   0%|          | 0/50 [00:00<?, ?it/s]Loading checkpoint shards:   2%|▏         | 1/50 [00:03<02:46,  3.40s/it]Loading checkpoint shards:   4%|▍         | 2/50 [00:09<04:12,  5.26s/it]Loading checkpoint shards:   6%|▌         | 3/50 [00:16<04:41,  5.99s/it]Loading checkpoint shards:   8%|▊         | 4/50 [00:23<04:52,  6.37s/it]Loading checkpoint shards:  10%|█         | 5/50 [00:30<04:52,  6.50s/it]Loading checkpoint shards:  12%|█▏        | 6/50 [00:37<04:46,  6.51s/it]Loading checkpoint shards:  14%|█▍        | 7/50 [00:43<04:39,  6.50s/it]Loading checkpoint shards:  16%|█▌        | 8/50 [00:49<04:32,  6.49s/it]Loading checkpoint shards:  18%|█▊        | 9/50 [00:56<04:28,  6.54s/it]Loading checkpoint shards:  20%|██        | 10/50 [01:02<04:08,  6.21s/it]Loading checkpoint shards:  22%|██▏       | 11/50 [01:08<03:59,  6.13s/it]Loading checkpoint shards:  24%|██▍       | 12/50 [01:13<03:47,  6.00s/it]Loading checkpoint shards:  26%|██▌       | 13/50 [01:19<03:39,  5.94s/it]Loading checkpoint shards:  28%|██▊       | 14/50 [01:25<03:30,  5.84s/it]Loading checkpoint shards:  30%|███       | 15/50 [01:31<03:29,  5.98s/it]Loading checkpoint shards:  32%|███▏      | 16/50 [01:37<03:19,  5.87s/it]Loading checkpoint shards:  34%|███▍      | 17/50 [01:45<03:34,  6.49s/it]Loading checkpoint shards:  36%|███▌      | 18/50 [01:51<03:28,  6.51s/it]Loading checkpoint shards:  38%|███▊      | 19/50 [01:57<03:12,  6.21s/it]Loading checkpoint shards:  40%|████      | 20/50 [02:02<03:01,  6.07s/it]Loading checkpoint shards:  40%|████      | 20/50 [02:05<03:08,  6.28s/it]
+Traceback (most recent call last):
+  File "/projects/mzampier/delta/sarcasm_bench/llama4.py", line 56, in <module>
+    model, processor = get_model_processor()
+  File "/projects/mzampier/delta/sarcasm_bench/llama4.py", line 42, in get_model_processor
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/transformers/models/auto/auto_factory.py", line 571, in from_pretrained
+    return model_class.from_pretrained(
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/transformers/modeling_utils.py", line 279, in _wrapper
+    return func(*args, **kwargs)
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/transformers/modeling_utils.py", line 4400, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/transformers/modeling_utils.py", line 4829, in _load_pretrained_model
+    disk_offload_index, cpu_offload_index = _load_state_dict_into_meta_model(
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/sbasne2/miniconda3/envs/delta/lib/python3.9/site-packages/transformers/modeling_utils.py", line 824, in _load_state_dict_into_meta_model
+    _load_parameter_into_model(model, param_name, param.to(param_device))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.50 GiB. GPU 0 has a total capacity of 79.25 GiB of which 903.50 MiB is free. Including non-PyTorch memory, this process has 78.36 GiB memory in use. Of the allocated memory 77.83 GiB is allocated by PyTorch, and 128.51 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

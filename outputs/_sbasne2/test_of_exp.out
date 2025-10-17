@@ -1,0 +1,14 @@
+
+==================== OpenFlamingo Explanation Generation ====================
+Loading OpenFlamingo model components...
+ Lang Encoder: anas-awadalla/mpt-1b-redpajama-200b
+ Vision Encoder: ViT-L-14 (openai)
+You are using config.init_device='cpu', but you can also use config.init_device="meta" with Composer + FSDP for fast initialization.
+Flamingo model initialized with 1046992944 trainable parameters
+Downloading checkpoint: openflamingo/OpenFlamingo-3B-vitl-mpt1b/checkpoint.pt
+Loading checkpoint state dict...
+Checkpoint loaded.
+OpenFlamingo model ready.
+Successfully saved explanations to /projects/mzampier/delta/sarcasm_bench/outputs/explanation/OpenFlamingo_explanation.json
+
+==================== OpenFlamingo Explanation Generated for 3510 Imgae-text pairs ====================

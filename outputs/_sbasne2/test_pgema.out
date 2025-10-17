@@ -1,0 +1,70 @@
+Starting PaliGemma Sarcasm Detection Pipeline...
+Loading PaliGemma model: google/paligemma-3b-mix-224...
+PaliGemma Model loaded. Device map: {'': 0}
+PaliGemma Model and Datasets loaded successfully.
+
+===== Processing Inference Type: zero =====
+Starting PaliGemma inference: type='zero', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+PaliGemma inference completed: type='zero', dataset='MuseDataset'. Total samples: 3001
+Overall Accuracy: 0.9980 (2995/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='zero', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+PaliGemma inference completed: type='zero', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5811 (1744/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='zero', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+PaliGemma inference completed: type='zero', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4672 (1402/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+
+===== Processing Inference Type: one =====
+Building PaliGemma assets for 1-shot...
+Built PaliGemma assets for 1-shot successfully (2 images, 2 segments).
+Starting PaliGemma inference: type='one', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+PaliGemma inference completed: type='one', dataset='MuseDataset'. Total samples: 3001
+Overall Accuracy: 0.9690 (2908/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='one', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+PaliGemma inference completed: type='one', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5698 (1710/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='one', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+PaliGemma inference completed: type='one', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4668 (1401/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+
+===== Processing Inference Type: few =====
+Building PaliGemma assets for 3-shot...
+Built PaliGemma assets for 3-shot successfully (6 images, 6 segments).
+Starting PaliGemma inference: type='few', dataset='MuseDataset'
+DataLoader created with 3510 batches.
+PaliGemma inference completed: type='few', dataset='MuseDataset'. Total samples: 3001
+Overall Accuracy: 0.6498 (1950/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='few', dataset='SarcNetDataset'
+DataLoader created with 3335 batches.
+PaliGemma inference completed: type='few', dataset='SarcNetDataset'. Total samples: 3001
+Overall Accuracy: 0.5268 (1581/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+Starting PaliGemma inference: type='few', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+PaliGemma inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4848 (1455/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/paligemma-3b-mix-224_metrics.log
+
+==================== PaliGemma Pipeline Finished ====================

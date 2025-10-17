@@ -1,0 +1,5 @@
+Running Explanation Generation in MuseDataset
+Loading PaliGemma model: google/paligemma-3b-mix-224...
+PaliGemma Model loaded. Device map: {'': 0}
+PaliGemma Model and Datasets loaded successfully.
+Successfully saved explanations to /projects/mzampier/delta/sarcasm_bench/outputs/explanation/paligemma_explanation.json

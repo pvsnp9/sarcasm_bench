@@ -1,0 +1,74 @@
+[
+    {
+        "datetime": "2025-05-19 12:03:40",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "zero",
+        "accuracy": 0.531,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1593,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 12:21:23",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "zero",
+        "accuracy": 0.438,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1314,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 12:32:51",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "one",
+        "accuracy": 0.52,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1560,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 12:44:55",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "one",
+        "accuracy": 0.4327,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1298,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 12:59:53",
+        "dataset_name": "MMSD2Dataset",
+        "inference_type": "few",
+        "accuracy": 0.5307,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1592,
+        "total_samples": 3000
+    },
+    {
+        "datetime": "2025-05-19 13:15:19",
+        "dataset_name": "SarcNetDataset",
+        "inference_type": "few",
+        "accuracy": 0.441,
+        "f2_score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "predicted_samples": 3000,
+        "correct_predictions": 1323,
+        "total_samples": 3000
+    }
+]

@@ -1,0 +1,24 @@
+Starting OpenFlamingo Sarcasm Detection Pipeline...
+Loading OpenFlamingo model components...
+ Lang Encoder: anas-awadalla/mpt-1b-redpajama-200b
+ Vision Encoder: ViT-L-14 (openai)
+You are using config.init_device='cpu', but you can also use config.init_device="meta" with Composer + FSDP for fast initialization.
+Flamingo model initialized with 1046992944 trainable parameters
+Downloading checkpoint: openflamingo/OpenFlamingo-3B-vitl-mpt1b/checkpoint.pt
+Loading checkpoint state dict...
+Checkpoint loaded.
+OpenFlamingo model ready.
+Moved OpenFlamingo model to device: cuda
+OpenFlamingo Model and Datasets loaded successfully.
+
+===== Processing Inference Type: few =====
+Building OpenFlamingo assets for 3-shot...
+Built OpenFlamingo assets for 3-shot successfully (6 images).
+Starting OpenFlamingo inference: type='few', dataset='MMSD2Dataset'
+DataLoader created with 24635 batches.
+OpenFlamingo inference completed: type='few', dataset='MMSD2Dataset'. Total samples: 3001
+Overall Accuracy: 0.4622 (1387/3001)
+Metrics updated in /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.json
+Detailed logs written/appended to /projects/mzampier/delta/sarcasm_bench/logs/OpenFlamingo-3B-vitl-mpt1b.log
+
+==================== OpenFlamingo Pipeline Finished ====================
